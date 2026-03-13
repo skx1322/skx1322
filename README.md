@@ -1,4 +1,6 @@
-## Hi there 👋
+## Greeting! I'm Kai Xing or you also call me 'Nerd' as my online alias 🧈, it's much butter!
+
+# About Me!
 
 <!--
 **skx1322/skx1322** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
